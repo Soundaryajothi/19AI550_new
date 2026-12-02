@@ -37,7 +37,6 @@ using static UnityEngine.GraphicsBuffer;
 
 public class AIPathfinder : MonoBehaviour
 {
-    // Start is called before the first frame update
     public Transform target; // Assign the target in the Inspector
     private NavMeshAgent agent;
     void Start()
@@ -45,7 +44,7 @@ public class AIPathfinder : MonoBehaviour
         agent = GetComponent<NavMeshAgent>(); // Get the NavMeshAgent
     }
 
-    // Update is called once per frame
+   
     void Update()
     {
         agent.SetDestination(target.position);
@@ -58,7 +57,6 @@ using UnityEngine;
 
 public class Moving : MonoBehaviour
 {
-    // Start is called before the first frame update
     public float moveDistance = 3f;
     public float moveSpeed = 2f;
     private Vector3 startPos;
@@ -67,7 +65,6 @@ void Start()
     startPos = transform.position;
     }
 
-    // Update is called once per frame
     void Update()
     {
        float movement=Random.Range(-moveDistance / 14, moveDistance / 14);
